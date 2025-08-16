@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Squada+One&display=swap" rel="stylesheet">
+
+  <title>JTGeats</title>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- HEADER / HERO SECTION -->
+    <header  class="hero">
+        
+          
+        <nav>
+            <a href="#" aria-label="Company logo" class="logo">
+                JTGeats
+            </a>
+
+            <ul id="navlinks" class="navitems">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Menu</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+
+            <div class="navbuttons">
+                <button>
+
+                    <img src="./assets/svgs/search.svg" alt="search">
+                </button>
+                <button class="bag">
+                    <img src="./assets/svgs/shopping-bag.svg" alt="shop">
+                        <div class="dot" ></div>
+
+                        
+                </button>
+                <button id="menu">
+                    <img width="25px" height="22" src="./assets/svgs/menu.svg" alt="menu">
+                </button>
+                <div class="dropdown-menu">
+                    <a href="#">Home</a>
+                    <a href="#">About</a>
+                    <a href="#">Menu</a>
+                    <a href="#">Blog</a>
+                    <a href="#">Contact</a>
+                  </div>
+            </div>
+        </nav>
+
+        <div class="hero-section">
+            <div class="left-hero">
+                <h1 class="hero-heading hero-heading-gap">Authentic Home food in India</h1>
+                <h2 class="hero-desc">JTGeats is a courier service in which authentic home 
+                    cook food is delivered to a customer.</h2>
+
+                <div  class="mobile-view">
+
+                    <div class="mobile-view-img">
+
+                        <img src="./assets/images/cuate.png" alt="hero-img">
+                    </div>
+                    <div class="hero-search">
+                        
+                        <input type="text" placeholder="Search food you love" class="hero-input">
+                        <button class="search-btn">Search</button>
+                    </div>
+                </div>
+                <div class="hero-search wide-screen-view">
+                    
+                    <input type="text" placeholder="Search food you love" class="hero-input">
+                    <button class="search-btn">Search</button>
+                </div>
+            </div>
+            <div class="right-hero wide-screen-view">
+                <img width="300px" src="./assets/images/cuate.png" alt="hero-img">
+            </div>
+        </div>
+    </header>
+    <main>
+
+   
+    <section class="foodsection">
+    
+        <template id="card-template">
+            <div class="card">
+                
+                <div class="discount-background">
+                  <div class="discount">
+                  </div>
+                </div>
+
+              <img class="card-image" src="" alt="food">
+              <div class="card-info">
+
+                  <div class="heading-container">
+                      
+                      <h3 class="card-title"></h3>
+                      <p class="card-desc"></p>
+                    </div>
+                    <div class="subheading-container">
+                        <div class="subheading-container-1">
+
+                            <div class="rating">
+                                <img src="./assets/svgs/star.svg" alt="star">
+                                <span class="rate"></span></div>
+                                <div class="duration"><p><span class="time"></span><span>min</span></p></div>
+                            </div>
+                                
+                                <button class="plus">
+                                    <img class="plus-btn" src="./assets/svgs/splus.svg" alt="plus">
+                            </button>
+                            <div class="minus-plus">
+                                <button id="minusbtn">
+
+                                    <img class="minus" src="./assets/svgs/minus.svg" alt="minus">
+                                </button>
+                                <div class="quantity"></div>
+                                <button id="plusbtn">
+
+                                    <img class="plus-btn" src="./assets/svgs/plus.svg" alt="plus">
+                                </button>
+                            </div>
+                    </div>
+                </div>
+            </div>
+          </template>
+          <h2 class="section2-heading">Home Kitchen</h2>
+          <div id="card-container"></div>
+          
+          <div id="carousel-container">
+            <h2 class="carousel-heading">Popular Items</h2>
+            <div id="carousel">
+                <div id="carousel-btns">
+
+                    <button id="back" class="navbtns"><img src="./assets/images/prev.png" alt="previous"></button>
+                    <button id="next" class="navbtns"><img src="./assets/images/next.png" alt="next"></button>
+                </div>
+                <div id="carousel-cards"></div>
+            </div>
+            <button id="req-btns">Request a Dish</button>
+        </div>
+
+    </section>
+
+    <section id="service-section">
+        <h2 class="service-section-heading ssh1">We are providing best 
+            </h2>
+        <h2 class="service-section-heading">home cooked food delivery service.</h2>
+
+        <p id="service-section-desc">Away from home and craving the tasty homemade recipes? 
+            Choose from a selection of our delicious home cooked dishes </p>
+        
+            <div class="video-container">
+
+                <video id="video">
+                    <source src="./assets/videos/vid.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <button id="playbtn" class="green-circle">
+                    <img src="./assets/images/play-btn.png"  alt="play">
+                    
+
+                </button>
+                <img class="thumbnail" src="./assets/images/video-img.png" alt="thumbnail">
+            </div> 
+            <div class="service-section-banner">
+
+            </div> 
+              
+    </section>
+    <section id="contactUs-section">
+        
+
+            <div class="contactus-left">
+                <h3>Do you have a question</h3>
+                <h3>or want to become a seller?</h3>
+                <p>Fill this form and our manager will contact you next 48 hours.</p>
+                
+                
+                <form id="contact-form" action="#" method="post" aria-label="Contact Form">
+                    <div id="form-field-1">
+                      <label for="name" class="visually-hidden">Your Name</label>
+                      <input 
+                        class="form-input form-fields" 
+                        type="text" 
+                        id="name" 
+                        name="name" 
+                        placeholder="Your Name" 
+                        aria-label="Your Name" 
+                        required 
+                      />
+                  
+                      <label for="email" class="visually-hidden">Your E-mail</label>
+                      <input 
+                        class="form-input form-fields" 
+                        type="email" 
+                        id="email" 
+                        name="email" 
+                        placeholder="Your e-mail" 
+                        aria-label="Your e-mail" 
+                        required 
+                      />
+                    </div>
+                  
+                    <label for="feedback" class="visually-hidden">Your Message</label>
+                    <textarea 
+                      class="form-input form-area" 
+                      name="message" 
+                      id="feedback" 
+                      cols="30" 
+                      rows="10" 
+                      placeholder="Your message" 
+                      aria-label="Your message"
+                      required
+                    ></textarea>
+                  
+                    <button id="form-btn" type="submit" aria-label="Submit contact form">
+                      Submit
+                    </button>
+                  </form>
+                  
+                
+                    <img id="small-screen" src="./assets/images/delivery-boy.png" alt="delivery">
+                
+                </div>
+            </div>
+            <div class="contactus-right">
+                <img src="./assets/images/delivery-boy.png" alt="contact-us">
+            </div>
+    </section>
+</main>
+    <footer>
+        <div class="footer-section">
+
+            <a href="#" aria-label="Company logo" class="logo">
+                JTGeats
+            </a>
+
+            <ul class="navitems footer-items">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Menu</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+
+            <div class="social-icons">
+                <a href="#"><img src="./assets/svgs/Facebook.svg" alt="facebook"></a>
+                <a href="#"><img  src="./assets/svgs/insta.svg" alt="instagram"></a>
+            </div>
+        </div>
+        <div class="end-line"></div>
+
+        <div class="footer-smallscreen">
+
+            <ul class="navitems">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Menu</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+    </footer>
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal">
+            <div class="modal-header">
+                <h2 class="modal-title">Request a Custom Dish</h2>
+                <p class="modal-subtitle">Tell us what you're craving. We'll connect you with our home chefs!</p>
+                <!-- <button class="close-btn" id="closeBtn">&times;</button> -->
+            </div>
+            <div class="modal-body">
+                <form id="dishRequestForm">
+                    <div class="form-group">
+                        <label for="name" class="form-label">Your Name</label>
+                        <input 
+                            type="text" 
+                            id="name-2" 
+                            name="name" 
+                            class="form-input2" 
+                            placeholder="Enter your full name"
+                            required
+                        >
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email" class="form-label">Email Address</label>
+                        <input 
+                            type="email" 
+                            id="email-2" 
+                            name="email" 
+                            class="form-input2" 
+                            placeholder="your@email.com"
+                            required
+                        >
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="dishDescription" class="form-label">Describe Your Dish</label>
+                        <textarea 
+                            id="dishDescription" 
+                            name="dishDescription" 
+                            class="form-textarea" 
+                            placeholder="Tell us about the dish you're craving... ingredients, cooking style, spice level, etc."
+                            required
+                        ></textarea>
+                    </div>
+                    
+                    <div class="btn-container">
+
+                        <button type="submit" class="submit-btn">Submit Request</button>
+                        <button type="button" class="close-btn" id="closeBtn">Cancel</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+  <script type="module" src="main.js">
+    
+  </script>
+</body>
+</html>
